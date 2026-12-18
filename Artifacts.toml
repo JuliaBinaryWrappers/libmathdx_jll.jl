@@ -1,0 +1,26 @@
+[[libmathdx]]
+arch = "x86_64"
+git-tree-sha1 = "776993aff6589c0e9091dbf47913f73528b62ba1"
+libc = "glibc"
+os = "linux"
+
+    [[libmathdx.download]]
+    sha256 = "844259a55f75af9f6ad9fb846f57c81163a20626dbc9c2c869a821fe22da7545"
+    url = "https://github.com/JuliaBinaryWrappers/libmathdx_jll.jl/releases/download/libmathdx-v0.5.0+0/libmathdx.v0.5.0.x86_64-linux-gnu.tar.gz"
+[[libmathdx]]
+arch = "aarch64"
+git-tree-sha1 = "7992357d0048f3226f119281da0287472874c8ff"
+libc = "glibc"
+os = "linux"
+
+    [[libmathdx.download]]
+    sha256 = "c1af558563dc23c33b4e4e98d8e78e1b974e40dd42c36be86deb8aaf3c9f55c0"
+    url = "https://github.com/JuliaBinaryWrappers/libmathdx_jll.jl/releases/download/libmathdx-v0.5.0+0/libmathdx.v0.5.0.aarch64-linux-gnu.tar.gz"
+[[libmathdx]]
+arch = "x86_64"
+git-tree-sha1 = "575093030ee2c20abd098a502cd536bcd238cee0"
+os = "windows"
+
+    [[libmathdx.download]]
+    sha256 = "98803dc6b49e4d4cac45041087b47f8c1d14c35c2ef52862ae36a696abd730bf"
+    url = "https://github.com/JuliaBinaryWrappers/libmathdx_jll.jl/releases/download/libmathdx-v0.5.0+0/libmathdx.v0.5.0.x86_64-w64-mingw32.tar.gz"
